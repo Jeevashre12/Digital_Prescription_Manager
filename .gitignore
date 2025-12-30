@@ -1,7 +1,7 @@
 # Virtual environment
 .venv/
 
-# Environment files
+# Environment filesss
 .env
 .env.py
 
