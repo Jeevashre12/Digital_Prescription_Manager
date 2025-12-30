@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Environment files
+.env
+.env.py
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+
+# Chroma vector database
+chroma_db/
+
+# Large datasets
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
